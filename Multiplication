@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Arithmetic Practice</title>
+  <style>
+    body {
+      background-color: #ffcce6; 
+      font-family: "Times New Roman", Georgia, serif;
+      font-size: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #ff99cc;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      border-bottom: 5px solid #ff66b2;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background-color: white;
+      border-radius: 15px;
+      padding: 30px;
+      margin-top: 40px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    h2 {
+      color: #cc0066;
+      margin-top: 30px;
+    }
+    button {
+      background-color: #ff66b2;
+      color: white;
+      font-size: 18px;
+      border-radius: 8px;
+      padding: 10px 20px;
+      margin: 10px;
+      cursor: pointer;
+      border: none;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #e0559c;
+    }
+    .output {
+      font-weight: bold;
+      margin-top: 10px;
+      color: #660033;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Arithmetic Practice</h1>
+  </header>
+
+  <div class="container">
+    <p>Click to add numbers:</p>
+    <button onclick="addNumbers(4)">Add Numbers</button>
+    <p class="output" id="additionResult"></p>
+
+    <p>Click to multiply numbers:</p>
+    <button onclick="multiplyNumbers()">Multiply Numbers</button>
+    <p class="output" id="multiplicationResult"></p>
+
+    <h2>Big Numbers</h2>
+  </div>
+
+  <script>
+   
+    function addNumbers(x, y = 7) {
+      const sum = x + y;
+      document.getElementById("additionResult").textContent = `Sum: ${sum}`;
+    }
+
+
+    const b = 12;
+    function multiplyNumbers() {
+      const a = 20;
+      const product = b * a;
+      document.getElementById("multiplicationResult").textContent = `Product: ${product}`;
+    }
+
+    
+    const multiply = function(c, d) {
+      return c * d;
+    };
+    console.log("9 × 4 =", multiply(9, 4)); 
+  </script>
+
+</body>
+</html>
